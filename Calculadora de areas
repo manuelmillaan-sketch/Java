@@ -1,0 +1,60 @@
+package tema2;
+
+import java.util.Scanner;
+
+public class a3tercerotema2 {
+    public static void main(String[] args) {
+        Scanner teclado = new Scanner(System.in);
+
+        System.out.println("Calculadora de Áreas");
+        System.out.println("1) Cuadrado");
+        System.out.println("2) Rectángulo");
+        System.out.println("3) Triángulo");
+        System.out.println("4) Círculo");
+        System.out.print("Opción ? : ");
+        int opcion = teclado.nextInt();
+
+        switch (opcion) {
+            case 1:
+                {
+                    System.out.print("Lado: ");
+                    double lado = teclado.nextDouble();
+                    double area = lado * lado;
+                    System.out.println("El área de Cuadrado es " + area);
+                    break;
+                }
+            case 2:
+                {
+                    System.out.print("Base: ");
+                    double base = teclado.nextDouble();
+                    System.out.print("Altura: ");
+                    double altura = teclado.nextDouble();
+                    double area = base * altura;
+                    System.out.println("El área de Rectángulo es " + area);
+                    break;
+                }
+            case 3:
+                {
+                    System.out.print("Base: ");
+                    double base = teclado.nextDouble();
+                    System.out.print("Altura: ");
+                    double altura = teclado.nextDouble();
+                    double area = (base * altura) / 2;
+                    System.out.println("El área de Triángulo es " + area);
+                    break;
+                }
+            case 4:
+                {
+                    System.out.print("Radio: ");
+                    double radio = teclado.nextDouble();
+                    double area = Math.PI * Math.pow(radio, 2);
+                    System.out.println("El área de Círculo es " + area);
+                    break;
+                }
+            default:
+                System.out.println("Error: opción incorrecta");
+                break;
+        }
+        
+    }
+}
