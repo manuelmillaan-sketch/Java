@@ -1,0 +1,33 @@
+package tema2;
+
+import java.util.Scanner;
+
+public class a2segundotema2 {
+    public static void main(String[] args) {
+        Scanner teclado = new Scanner(System.in);
+
+        System.out.print("Nombre: ");
+        String nombre = teclado.nextLine();
+
+        System.out.print("Edad: ");
+        int edad = teclado.nextInt();
+
+        double base = 8;
+        double precio;
+
+        if (edad <= 7) {
+            precio = 0;
+        } else if (edad >= 8 && edad <= 17) {
+            precio = base * 0.75;
+        } else if (edad >= 18 && edad <= 55) {
+            precio = base;
+        } else if (edad >= 56 && edad <= 70) {
+            precio = base * 0.75;
+        } else {
+            precio = 0;
+        }
+
+        System.out.println("Hola, bienvenido " + nombre);
+        System.out.println("Tu precio es de: " + precio + " €");
+    }
+}
