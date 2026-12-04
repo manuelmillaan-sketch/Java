@@ -1,0 +1,32 @@
+package tema2;
+
+import java.util.Scanner;
+
+public class a1primerotema2 {
+
+    public static void main(String[] args) {
+        Scanner teclado = new Scanner(System.in);
+        
+        System.out.println("Dime tu número del 1 al 12 ");
+        
+        int num = teclado.nextInt();
+        
+        if (num >= 1 && num <=3 ){
+            System.out.println("Invierno");
+        }
+        else if (num >= 4 && num <=6 ){
+            System.out.println("Primavera");
+        }
+        else if (num >= 7 && num <=9 ){
+            System.out.println("Verano");
+        }
+        else if (num >= 10 && num <=12 ){
+            System.out.println("Otoño");
+        }
+        else {
+            System.out.println("Número incorrecto");
+        }
+
+    }
+
+}
